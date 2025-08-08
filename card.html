@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thank You!</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="background">
+    <div class="hearts"></div>
+  </div>
+  <audio autoplay loop hidden>
+    <source src="backgorund.mp3.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <button onclick="playMusic()">Play Background Music</button>
+
+<audio id="bg-music" loop>
+  <source src="backgorund.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  function playMusic() {
+    document.getElementById('bg-music').play();
+  }
+</script>
+  
+  <div class="card">
+    <h1 class="glow">Thank You! 💖</h1>
+    <p class="typewriter">
+      Dear Vanshika My Love ,<br/>
+      Thank you so much for making my birthday <br/>
+      unforgettable! <br>
+      Your love, support, <br>
+      and presence meant the world to me.<br/>
+      You're the best! 💫
+    </p>
+    <p class="signature">– With Love, Chetan </p>
+  </div>
+</body>
+</html>

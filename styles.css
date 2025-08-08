@@ -1,0 +1,99 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Background */
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #ffe5ec, #ffc2d1, #ffb3c6);
+    overflow: hidden;
+    font-family: 'Comic Sans MS', cursive;
+  }
+  
+  /* Card */
+  .card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    text-align: center;
+    max-width: 500px;
+    animation: popUp 1s ease-out forwards;
+    transform: scale(0);
+  }
+  
+  /* Pop Up Animation */
+  @keyframes popUp {
+    to {
+      transform: scale(1);
+    }
+  }
+  
+  /* Glow Title */
+  .glow {
+    font-size: 2.5em;
+    color: #ff69b4;
+    text-shadow: 0 0 10px #ff1493, 0 0 20px #ff69b4, 0 0 30px #ff69b4;
+    animation: glow 2s infinite alternate;
+  }
+  
+  @keyframes glow {
+    from { text-shadow: 0 0 5px #ff69b4; }
+    to { text-shadow: 0 0 20px #ff1493, 0 0 30px #ff69b4; }
+  }
+  
+  /* Typewriter Text */
+  .typewriter {
+    margin: 20px 0;
+    color: #333;
+    font-size: 1.2em;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #ff69b4;
+    animation: typing 6s steps(40) 1s 1 normal both, blink 0.7s step-end infinite;
+  }
+  
+  @keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+  }
+  
+  @keyframes blink {
+    from, to { border-color: transparent }
+    50% { border-color: #ff69b4; }
+  }
+  
+  /* Signature */
+  .signature {
+    font-style: italic;
+    margin-top: 20px;
+    color: #666;
+  }
+  
+  /* Floating Hearts */
+  .background .hearts {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://cdn-icons-png.flaticon.com/512/833/833472.png');
+    background-repeat: repeat;
+    background-size: 30px;
+    animation: floatHearts 20s linear infinite;
+    opacity: 0.1;
+  }
+  
+  @keyframes floatHearts {
+    0% {
+      background-position: 0 0;
+    }
+    100% {
+      background-position: 0 -2000px;
+    }
+  }
+  
